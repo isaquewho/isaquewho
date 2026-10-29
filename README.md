@@ -1,7 +1,7 @@
 <div align="center">
 
 # Isaque Araujo
-### Desenvolvedor & Estagiário de T.I. | Limeira, SP
+### Desenvolvedor Full Stack & IA aplicada | Limeira, SP
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/isaque-araujo0)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isaquewho)
@@ -15,15 +15,22 @@
 
 ```typescript
 const isaque = {
-  idade:     18,
-  cidade:    "Limeira, SP — Brasil",
-  formacao:  "Ciências da Computação @ UNIP (1º sem)",
-  tecnico:   "Técnico em Desenvolvimento de Sistemas @ FIEC",
-  atualmente: "Estagiário de T.I. @ Clínica Gaseo",
-  foco:      ["Desenvolvimento Web", "Automação", "IA Aplicada"],
-  buscando:  "Oportunidades de estágio e desenvolvimento",
+  cidade:     "Limeira, SP — Brasil",
+  formacao:   "Ciência da Computação @ UNIP (conclusão dez/2029)",
+  tecnico:    "Técnico em Desenvolvimento de Sistemas @ FIEC (2025)",
+  atualmente: "Estagiário de Desenvolvimento @ Gaseo Medicina Ocupacional",
+  foco:       ["IA aplicada", "Agentes e RAG", "Full Stack TypeScript"],
+  buscando:   "Estágio em desenvolvimento / GenAI",
 };
 ```
+
+---
+
+### 🤖 Como trabalho com IA
+
+- Desenvolvo com agentes (Claude Code e Gemini) que dividem e revisam tarefas, guiados por documentação de contexto e memória de projeto.
+- Configurei um piloto de RAG (AnythingLLM) sobre manuais internos de suporte e aprendi na prática que a qualidade da resposta depende mais da documentação do que do modelo.
+- No Nexus Life OS, o usuário registra gastos em linguagem natural ("gastei 50 no uber") e a IA transforma em dado estruturado.
 
 ---
 
@@ -37,10 +44,12 @@ const isaque = {
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Backend & Banco de Dados**
 
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -62,7 +71,7 @@ const isaque = {
 #### [Nexus Life OS](https://nexus-life-os-web.vercel.app/pt-BR)
 > Sistema operacional pessoal — finanças, hábitos, metas e IA integrada
 
-Plataforma web completa construída do zero com **Next.js 16**, **React 19**, **PostgreSQL serverless** (Neon + Drizzle ORM), **Clerk Auth** e **IA em linguagem natural**. Disponível em PT-BR e EN-US, em produção na Vercel.
+Plataforma web completa construída do zero com **Next.js 16**, **React 19**, **PostgreSQL serverless** (Neon + Drizzle ORM), **Clerk Auth** e **IA em linguagem natural**. Disponível em PT-BR e EN-US, em produção na Vercel. *(código privado — demo no link)*
 
 #### [Sistema de Delivery – Casa de KisaVita](https://restaurante-kisavita.vercel.app)
 > SPA para automatizar pedidos via WhatsApp com painel administrativo
